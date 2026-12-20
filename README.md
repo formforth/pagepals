@@ -31,3 +31,11 @@ For example, an agent records why a deployment stayed on a pinned dependency. Th
 Keep private documents in your own storage. No chat history, email or Slack import is required. PagePals ships instructions and templates. Installing the skill alone does not authorize connectors or start a job.
 
 [Walkthrough](docs/walkthrough.md) · [Brand](docs/brand/README.md) · [MIT license](LICENSE)
+
+## Maintain the Skill
+
+Edit [the portable package](skills/pagepals/SKILL.md) directly. Install the entire folder so relative references and templates travel with it. No runtime binary or generated copy is required.
+
+Keep the version in frontmatter. When changing the trigger description, update the [positive and negative examples](skills/pagepals/evals/tasks/) in English and Japanese.
+
+Run `nix run .#skill-check` from the repository root for metadata, local links, trigger fixture consistency, Waza readiness and a GitHub CLI publishing dry run. For just the offline checks, use `python3 scripts/check-skill.py` with Python 3.9+ and PyYAML. Mock fixtures describe intended routing. Test actual selection with your target agent. Neither check publishes a release.

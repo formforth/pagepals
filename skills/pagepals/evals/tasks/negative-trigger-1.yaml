@@ -1,0 +1,15 @@
+id: negative-trigger-001
+name: Negative Trigger 1
+description: PagePals routing example.
+tags:
+  - negative-trigger
+inputs:
+  prompt: "Find the latest invoice in OneDrive."
+expected:
+  should_trigger: false
+graders:
+  - type: trigger
+    name: negative-trigger
+    config:
+      skill_path: skills/pagepals/SKILL.md
+      mode: negative

@@ -1,0 +1,15 @@
+id: negative-trigger-002
+name: Negative Trigger 2
+description: PagePals routing example.
+tags:
+  - negative-trigger
+inputs:
+  prompt: "PanePalsで前回のやり取りを復元して。"
+expected:
+  should_trigger: false
+graders:
+  - type: trigger
+    name: negative-trigger
+    config:
+      skill_path: skills/pagepals/SKILL.md
+      mode: negative
