@@ -12,23 +12,17 @@ description: |
 
 # PagePals
 
-For a lookup or capture, open the configured workspace guide and follow its corresponding section. For a manual merge, follow the daily prompt once. Do not provision another workspace for these operations.
+For lookup or capture, follow the existing workspace guide. Never create a second workspace for these operations. For manual maintenance, run the [daily prompt](templates/daily.md) once.
 
-## 1. Set up
+## Setup
 
-1. Resolve the intended folder, audience and connected account. For scheduling, resolve one provider, local time and time zone. Ask only for missing choices that affect access or execution. Use an isolated private folder by default. Never broaden sharing to fix access.
-2. Follow [storage](references/storage.md). Within the chosen root, find or create two folders named inbox and knowledge and a document named pagepals.md. Reuse existing IDs. Stop on ambiguous names. Keep actual notes, credentials and account links outside this source repository.
-3. Populate a new guide from [pagepals.md](templates/pagepals.md), replacing {{INBOX}} and {{KNOWLEDGE}} with stable folder links. Preserve existing guidance on reruns. For updates, compare and merge only requested changes.
-4. Replace {{GUIDE}} in [instructions](templates/instructions.md) and [daily](templates/daily.md) with the guide link. Use the user's working language. Install the short instruction only in the intended agent or project. If unavailable, return the rendered text.
-5. Follow [scheduling](references/scheduling.md). Run the verification below before enabling unattended writes. If access is missing, return the next required action and the rendered prompt. Never claim registration from prompt generation.
+1. Resolve the root, audience and connected account. Default to private access. Never broaden sharing or put workspace data in this repository.
+2. Follow [storage](references/storage.md). Reuse existing items by ID. Stop on ambiguous names. Create missing inbox and knowledge folders. For a new pagepals.md, render the [guide](templates/pagepals.md) with {{INBOX}} and {{KNOWLEDGE}} folder links. Preserve existing customizations.
+3. Substitute the guide link for {{GUIDE}} in the [instructions](templates/instructions.md) and daily prompt. Install only in the intended project. Return rendered text if installation is unavailable.
+4. Verify before enabling one [schedule](references/scheduling.md). Confirm provider, time and zone. Report blockers and pending approvals.
 
-## 2. Verify
+## Verify
 
-Use a unique synthetic topic in an isolated test folder with the same access model. Render a test guide pointing only there. Use the intended writer, scheduler and reader accounts.
+Use an isolated test guide and folders with equivalent permissions. Capture a synthetic decision with an ID and source. Run maintenance twice. Verify one entry, a processed note and retrieval with citation in a fresh session. Test conflicting evidence and read-only access. Preserve prior decisions and leave failed writes pending.
 
-- Capture one synthetic decision with an ID and a source. Run the daily prompt twice. Reopen storage and confirm one topic, one occurrence of the ID and a processed note.
-- Try a conflicting note. Confirm the original decision survives and the conflict is visible. With read-only access, confirm no note is marked processed.
-- In a fresh conversation, retrieve the decision and its source by topic. Remove only disposable fixtures you created, if allowed.
-- Report the root link, tested identities, read and write results, schedule ID, time zone, next run and any pending approval. Distinguish a manual test from a verified unattended run. Verify the first scheduled result separately.
-
-For diagnostics, check account, scope, guide links, last run, pending approvals and unresolved inbox IDs before retrying. To disable maintenance, pause only the matching schedule and preserve the documents.
+Report the root link, tested accounts, results, schedule ID and next run. Verify unattended execution separately. For failures, inspect access, approvals, links and pending IDs before retrying. To disable, pause only the matching task and retain documents.
