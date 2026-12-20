@@ -43,7 +43,5 @@ jobs:
         with:
           github_access_token: ${{ github.token }}
 
-      - name: Check PagePals and dry-run Skill packaging
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Check PagePals with Waza
         run: nix run --no-update-lock-file .#skill-check

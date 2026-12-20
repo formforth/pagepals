@@ -42,4 +42,4 @@ Edit [the portable package](skills/pagepals/SKILL.md) directly. Install the enti
 
 Keep the version in frontmatter. When changing the trigger description, update the [positive and negative examples](skills/pagepals/evals/tasks/) in English and Japanese.
 
-Run `nix run .#skill-check` from the repository root for metadata, local links, trigger fixture consistency, Waza readiness and a GitHub CLI publishing dry run. For just the offline checks, use `python3 scripts/check-skill.py` with Python 3.9+ and PyYAML. Mock fixtures describe intended routing. Test actual selection with your target agent. Neither check publishes a release.
+Run `nix run .#skill-check` from the repository root. CI uses the same Waza readiness check. The trigger fixtures describe expected behavior. Test actual routing with your target agent.
