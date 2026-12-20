@@ -32,6 +32,10 @@ Keep private documents in your own storage. No chat history, email or Slack impo
 
 [Walkthrough](docs/walkthrough.md) · [Brand](docs/brand/README.md) · [MIT license](LICENSE)
 
+## Scheduling references
+
+See [ChatGPT scheduled tasks](https://help.openai.com/en/articles/10291617), [Claude Cowork recurring tasks](https://support.claude.com/en/articles/13854387) and [Gemini schedules](https://support.google.com/gemini/answer/16316416?hl=en) for provider-specific availability.
+
 ## Maintain the Skill
 
 Edit [the portable package](skills/pagepals/SKILL.md) directly. Install the entire folder so relative references and templates travel with it. No runtime binary or generated copy is required.
