@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="476" height="110" viewBox="0 0 476 110" role="img" aria-label="PagePals">
+<g fill="white">
+<path d="M4 78V25Q4 21 9 18Q31 4 58 19V79Q33 68 8 81Q4 83 4 78M62 19Q89 4 111 18Q116 21 116 25V78Q116 83 112 81Q87 68 62 79Z"/>
+<g stroke="#0B162F" stroke-width="4.8" stroke-linecap="round" fill="none"><path d="M19 43q4-8 8 0m8 0q4-8 8 0M26 52q5 7 10 0"/><path transform="translate(57)" d="M19 43q4-8 8 0m8 0q4-8 8 0M26 52q5 7 10 0"/></g>
+<path fill="#79C6FF" d="M47 68Q47 65 50 65H70Q73 65 73 68V100L60 91L47 100Z"/>
+<rect x="115" y="24" width="12" height="15" rx="3" fill="#F52C39"/>
+<rect x="115" y="43" width="12" height="15" rx="3" fill="#FFB918"/>
+<rect x="115" y="62" width="12" height="15" rx="3" fill="#00995A"/></g><g fill="none" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path stroke="white" transform="translate(149)" d="M0 69V25H16C36 25 36 51 16 51H0"/>
+<path stroke="white" transform="translate(196)" d="M25 69V50Q25 38 12 38Q6 38 2 41M25 52C-12 45 -5 81 20 66L25 61"/>
+<path stroke="white" transform="translate(239)" d="M29 39V68Q29 90 4 80M29 53a14 15 0 1 1-28 0a14 15 0 1 1 28 0"/>
+<path stroke="white" transform="translate(284)" d="M1 53H29C28 30 0 34 0 54Q1 75 25 66"/>
+<path stroke="#79C6FF" transform="translate(332)" d="M0 69V25H16C36 25 36 51 16 51H0"/>
+<path stroke="#79C6FF" transform="translate(379)" d="M25 69V50Q25 38 12 38Q6 38 2 41M25 52C-12 45 -5 81 20 66L25 61"/>
+<path stroke="#79C6FF" transform="translate(422)" d="M0 23V69"/>
+<path stroke="#79C6FF" transform="translate(440)" d="M23 41C-2 31 -8 52 12 53C35 56 25 77 1 66"/></g>
+</svg>
