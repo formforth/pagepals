@@ -1,0 +1,15 @@
+id: positive-trigger-001
+name: Positive Trigger 1
+description: PagePals routing example.
+tags:
+  - positive-trigger
+inputs:
+  prompt: "Set up PagePals on Google Drive and schedule daily maintenance with Claude Cowork."
+expected:
+  should_trigger: true
+graders:
+  - type: trigger
+    name: positive-trigger
+    config:
+      skill_path: skills/pagepals/SKILL.md
+      mode: positive

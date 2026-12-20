@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="110" viewBox="0 0 130 110" role="img" aria-label="PagePals">
+<g fill="#0B162F">
+<path d="M4 78V25Q4 21 9 18Q31 4 58 19V79Q33 68 8 81Q4 83 4 78M62 19Q89 4 111 18Q116 21 116 25V78Q116 83 112 81Q87 68 62 79Z"/>
+<g stroke="white" stroke-width="4.8" stroke-linecap="round" fill="none"><path d="M19 43q4-8 8 0m8 0q4-8 8 0M26 52q5 7 10 0"/><path transform="translate(57)" d="M19 43q4-8 8 0m8 0q4-8 8 0M26 52q5 7 10 0"/></g>
+<path fill="#0969ED" d="M47 68Q47 65 50 65H70Q73 65 73 68V100L60 91L47 100Z"/>
+<rect x="115" y="24" width="12" height="15" rx="3" fill="#F52C39"/>
+<rect x="115" y="43" width="12" height="15" rx="3" fill="#FFB918"/>
+<rect x="115" y="62" width="12" height="15" rx="3" fill="#00995A"/></g>
+</svg>
